@@ -1,7 +1,7 @@
 #!/bin/bash
 # XiaoHe-Box (小何全能 Linux 工具箱) 总入口
 
-REPO_RAW="${XIAOHE_REPO_RAW:-https://raw.githubusercontent.com/hezhanleiok/xiaohe-box/main}"
+REPO_RAW="${XIAOHE_REPO_RAW:-https://raw.githubusercontent.com/junyi413/xiaohe/main}"
 SCRIPT_PATH="${BASH_SOURCE[0]:-}"
 SCRIPT_DIR=""
 if [ -n "$SCRIPT_PATH" ] && [ -f "$SCRIPT_PATH" ]; then
