@@ -5,7 +5,7 @@
 ## 快速开始
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/hezhanleiok/xiaohe-box/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/junyi413/xiaohe/main/install.sh)
 ```
 
 安装后可在终端直接输入 `xiaohe` 或 `xh` 打开菜单（非 root 用户若命令未生效，执行 `source ~/.bashrc` 或重开终端）。
